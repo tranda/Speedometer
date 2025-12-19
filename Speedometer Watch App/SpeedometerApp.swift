@@ -9,9 +9,17 @@ import SwiftUI
 
 @main
 struct Speedometer_Watch_AppApp: App {
+    @StateObject private var speedManager = SpeedManager()
+
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            NavigationStack {
+                TabView {
+                    ContentView(speedManager: speedManager)
+                    ChartView(speedManager: speedManager)
+                }
+                .tabViewStyle(.verticalPage)
+            }
         }
     }
 }

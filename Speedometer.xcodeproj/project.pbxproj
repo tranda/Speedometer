@@ -12,6 +12,9 @@
 		34C2D7512E0EB655006B2F53 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34C2D7502E0EB655006B2F53 /* ContentView.swift */; };
 		34C2D7532E0EB656006B2F53 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 34C2D7522E0EB656006B2F53 /* Assets.xcassets */; };
 		34C2D7562E0EB656006B2F53 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 34C2D7552E0EB656006B2F53 /* Preview Assets.xcassets */; };
+		34C2D7612E0EB779006B2F53 /* SpeedManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34C2D7602E0EB779006B2F53 /* SpeedManager.swift */; };
+		34C2D7632E0EB81A006B2F53 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34C2D7622E0EB81A006B2F53 /* SettingsView.swift */; };
+		34C2D7642E0EB900006B2F53 /* ChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34C2D7652E0EB900006B2F53 /* ChartView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -45,6 +48,9 @@
 		34C2D7502E0EB655006B2F53 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		34C2D7522E0EB656006B2F53 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		34C2D7552E0EB656006B2F53 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		34C2D7602E0EB779006B2F53 /* SpeedManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeedManager.swift; sourceTree = "<group>"; };
+		34C2D7622E0EB81A006B2F53 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		34C2D7652E0EB900006B2F53 /* ChartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChartView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -78,8 +84,11 @@
 		34C2D74D2E0EB655006B2F53 /* Speedometer Watch App */ = {
 			isa = PBXGroup;
 			children = (
+				34C2D7622E0EB81A006B2F53 /* SettingsView.swift */,
+				34C2D7602E0EB779006B2F53 /* SpeedManager.swift */,
 				34C2D74E2E0EB655006B2F53 /* SpeedometerApp.swift */,
 				34C2D7502E0EB655006B2F53 /* ContentView.swift */,
+				34C2D7652E0EB900006B2F53 /* ChartView.swift */,
 				34C2D7522E0EB656006B2F53 /* Assets.xcassets */,
 				34C2D7542E0EB656006B2F53 /* Preview Content */,
 			);
@@ -193,7 +202,10 @@
 			buildActionMask = 2147483647;
 			files = (
 				34C2D7512E0EB655006B2F53 /* ContentView.swift in Sources */,
+				34C2D7632E0EB81A006B2F53 /* SettingsView.swift in Sources */,
+				34C2D7612E0EB779006B2F53 /* SpeedManager.swift in Sources */,
 				34C2D74F2E0EB655006B2F53 /* SpeedometerApp.swift in Sources */,
+				34C2D7642E0EB900006B2F53 /* ChartView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -334,6 +346,7 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = Speedometer;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Speedometer needs your location to measure your speed.";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				INFOPLIST_KEY_WKWatchOnly = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -364,6 +377,7 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = Speedometer;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Speedometer needs your location to measure your speed.";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				INFOPLIST_KEY_WKWatchOnly = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
