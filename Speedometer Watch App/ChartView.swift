@@ -107,7 +107,7 @@ struct ChartView: View {
                     AxisMarks(position: .leading, values: .automatic(desiredCount: 3)) { value in
                         AxisValueLabel {
                             if let speed = value.as(Double.self) {
-                                Text("\(Int(speed))")
+                                Text(String(format: "%.1f", speed))
                                     .font(.system(size: 8))
                             }
                         }
@@ -127,21 +127,21 @@ struct ChartView: View {
                         Text("10s")
                             .font(.system(size: 8))
                             .foregroundColor(.secondary)
-                        Text(String(format: "%.0f", speedManager.avg10s))
+                        Text(String(format: "%.1f", speedManager.avg10s))
                             .font(.system(size: 11, weight: .semibold))
                     }
                     HStack(spacing: 2) {
                         Text("1m")
                             .font(.system(size: 8))
                             .foregroundColor(.secondary)
-                        Text(String(format: "%.0f", speedManager.avg1min))
+                        Text(String(format: "%.1f", speedManager.avg1min))
                             .font(.system(size: 11, weight: .semibold))
                     }
                     HStack(spacing: 2) {
                         Text("AVG")
                             .font(.system(size: 8))
                             .foregroundColor(.secondary)
-                        Text(String(format: "%.0f", speedManager.averageSpeed))
+                        Text(String(format: "%.1f", speedManager.averageSpeed))
                             .font(.system(size: 11, weight: .semibold))
                     }
                 }
@@ -150,7 +150,7 @@ struct ChartView: View {
                     Text("MAX")
                         .font(.system(size: 9))
                         .foregroundColor(.secondary)
-                    Text(String(format: "%.0f", speedManager.maxSpeed))
+                    Text(String(format: "%.1f", speedManager.maxSpeed))
                         .font(.system(size: 13, weight: .semibold))
                 }
             }

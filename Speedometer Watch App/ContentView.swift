@@ -20,21 +20,21 @@ struct ContentView: View {
                             Text("10s")
                                 .font(.system(size: 8))
                                 .foregroundColor(.secondary)
-                            Text(String(format: "%.0f", speedManager.avg10s))
+                            Text(String(format: "%.1f", speedManager.avg10s))
                                 .font(.system(size: 14, weight: .semibold))
                         }
                         HStack(spacing: 2) {
                             Text("1m")
                                 .font(.system(size: 8))
                                 .foregroundColor(.secondary)
-                            Text(String(format: "%.0f", speedManager.avg1min))
+                            Text(String(format: "%.1f", speedManager.avg1min))
                                 .font(.system(size: 14, weight: .semibold))
                         }
                         HStack(spacing: 2) {
                             Text("AVG")
                                 .font(.system(size: 8))
                                 .foregroundColor(.secondary)
-                            Text(String(format: "%.0f", speedManager.averageSpeed))
+                            Text(String(format: "%.1f", speedManager.averageSpeed))
                                 .font(.system(size: 14, weight: .semibold))
                         }
                     }
@@ -43,14 +43,14 @@ struct ContentView: View {
                         Text("MAX")
                             .font(.system(size: 9))
                             .foregroundColor(.secondary)
-                        Text(String(format: "%.0f", speedManager.maxSpeed))
+                        Text(String(format: "%.1f", speedManager.maxSpeed))
                             .font(.system(size: 14, weight: .semibold))
                     }
                 }
                 Spacer()
             }
             .padding(.horizontal, 8)
-            .padding(.top, 20)
+            .padding(.top, 6)
 
             // Foreground: Time, Ring, Distance, Button
             VStack(spacing: 2) {
@@ -68,8 +68,8 @@ struct ContentView: View {
                         .animation(.easeOut, value: speedManager.currentSpeed)
 
                     VStack(spacing: 0) {
-                        Text(String(format: "%.0f", speedManager.currentSpeed))
-                            .font(.system(size: 40, weight: .bold))
+                        Text(String(format: "%.1f", speedManager.currentSpeed))
+                            .font(.system(size: 36, weight: .bold))
                         Text("km/h")
                             .font(.system(size: 10))
                             .foregroundColor(.secondary)

@@ -15,6 +15,10 @@
 		34C2D7612E0EB779006B2F53 /* SpeedManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34C2D7602E0EB779006B2F53 /* SpeedManager.swift */; };
 		34C2D7632E0EB81A006B2F53 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34C2D7622E0EB81A006B2F53 /* SettingsView.swift */; };
 		34C2D7642E0EB900006B2F53 /* ChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34C2D7652E0EB900006B2F53 /* ChartView.swift */; };
+		34C2D7672E0EB901006B2F53 /* Session.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34C2D7662E0EB901006B2F53 /* Session.swift */; };
+		34C2D7692E0EB902006B2F53 /* SessionStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34C2D7682E0EB902006B2F53 /* SessionStorage.swift */; };
+		34C2D76B2E0EB903006B2F53 /* HistoryListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34C2D76A2E0EB903006B2F53 /* HistoryListView.swift */; };
+		34C2D76D2E0EB904006B2F53 /* SessionDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34C2D76C2E0EB904006B2F53 /* SessionDetailView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -51,6 +55,10 @@
 		34C2D7602E0EB779006B2F53 /* SpeedManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeedManager.swift; sourceTree = "<group>"; };
 		34C2D7622E0EB81A006B2F53 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		34C2D7652E0EB900006B2F53 /* ChartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChartView.swift; sourceTree = "<group>"; };
+		34C2D7662E0EB901006B2F53 /* Session.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Session.swift; sourceTree = "<group>"; };
+		34C2D7682E0EB902006B2F53 /* SessionStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionStorage.swift; sourceTree = "<group>"; };
+		34C2D76A2E0EB903006B2F53 /* HistoryListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryListView.swift; sourceTree = "<group>"; };
+		34C2D76C2E0EB904006B2F53 /* SessionDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionDetailView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -89,6 +97,10 @@
 				34C2D74E2E0EB655006B2F53 /* SpeedometerApp.swift */,
 				34C2D7502E0EB655006B2F53 /* ContentView.swift */,
 				34C2D7652E0EB900006B2F53 /* ChartView.swift */,
+				34C2D7662E0EB901006B2F53 /* Session.swift */,
+				34C2D7682E0EB902006B2F53 /* SessionStorage.swift */,
+				34C2D76A2E0EB903006B2F53 /* HistoryListView.swift */,
+				34C2D76C2E0EB904006B2F53 /* SessionDetailView.swift */,
 				34C2D7522E0EB656006B2F53 /* Assets.xcassets */,
 				34C2D7542E0EB656006B2F53 /* Preview Content */,
 			);
@@ -206,6 +218,10 @@
 				34C2D7612E0EB779006B2F53 /* SpeedManager.swift in Sources */,
 				34C2D74F2E0EB655006B2F53 /* SpeedometerApp.swift in Sources */,
 				34C2D7642E0EB900006B2F53 /* ChartView.swift in Sources */,
+				34C2D7672E0EB901006B2F53 /* Session.swift in Sources */,
+				34C2D7692E0EB902006B2F53 /* SessionStorage.swift in Sources */,
+				34C2D76B2E0EB903006B2F53 /* HistoryListView.swift in Sources */,
+				34C2D76D2E0EB904006B2F53 /* SessionDetailView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

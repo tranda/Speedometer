@@ -2,17 +2,26 @@ import Foundation
 import CoreLocation
 import Combine
 
-struct SpeedSample: Identifiable {
-    let id = UUID()
+struct SpeedSample: Identifiable, Codable {
+    let id: UUID
     let time: Date
     let speed: Double
     let distance: Double
+
+    init(id: UUID = UUID(), time: Date, speed: Double, distance: Double) {
+        self.id = id
+        self.time = time
+        self.speed = speed
+        self.distance = distance
+    }
 }
 
 class SpeedManager: NSObject, ObservableObject, CLLocationManagerDelegate {
     private var locationManager = CLLocationManager()
     private var lastLocation: CLLocation?
     private var sessionStart: Date = Date()
+
+    weak var sessionStorage: SessionStorage?
 
     @Published var currentSpeed: Double = 0.0
     @Published var averageSpeed: Double = 0.0
@@ -85,6 +94,18 @@ class SpeedManager: NSObject, ObservableObject, CLLocationManagerDelegate {
     func stopTracking() {
         locationManager.stopUpdatingLocation()
         isTracking = false
+        saveCurrentSession()
+    }
+
+    private func saveCurrentSession() {
+        guard totalDistance >= 10, !speedHistory.isEmpty else { return }
+
+        let session = Session(
+            startDate: sessionStart,
+            endDate: Date(),
+            samples: speedHistory
+        )
+        sessionStorage?.save(session)
     }
 
     private func resetStats() {
